@@ -1,0 +1,58 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>HR Dashboard</title>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="dashboard.css">
+</head>
+<body>
+
+  <div class="app-container">
+    <div class="top-bar">
+      <div class="brand-title">⚙️ HR Panel</div>
+      <div class="user-icons">👤 🔔</div>
+    </div>
+
+    <div class="search-container">
+      <input type="text" class="search-input" placeholder="🔍 Search by Employee Name, ID, or Email">
+    </div>
+
+    <div class="stats-container" style="margin-top: 15px;">
+      <div class="stat-box">
+        <h3>142</h3>
+        <p>Active Employees</p>
+      </div>
+      <div class="stat-box">
+        <h3 style="color: var(--red);">12</h3>
+        <p>Pending Approvals</p>
+      </div>
+    </div>
+
+    <div class="menu-grid">
+      <div class="grid-item"><div class="grid-icon">➕</div><div class="grid-text">Create Employee</div></div>
+      <div class="grid-item"><div class="grid-icon">👥</div><div class="grid-text">Employee List</div></div>
+      <div class="grid-item"><div class="grid-icon">📝</div><div class="grid-text">Leave Approvals</div></div>
+      <div class="grid-item"><div class="grid-icon">📈</div><div class="grid-text">Attendance Reports</div></div>
+      <div class="grid-item"><div class="grid-icon">📁</div><div class="grid-text">HR Documents</div></div>
+      <div class="grid-item"><div class="grid-icon">🎉</div><div class="grid-text">Events</div></div>
+    </div>
+
+    <h3 class="section-title">Pending Leave Requests</h3>
+    <div class="list-container">
+      <div class="list-card">
+        <div class="list-info">
+          <h4>Rahul Sharma (Emp-102)</h4>
+          <p>Sick Leave • 2 Days (28 May - 29 May)</p>
+        </div>
+        <div class="list-actions">
+          <button class="btn-sm btn-accept">Accept</button>
+          <button class="btn-sm btn-reject">Reject</button>
+        </div>
+      </div>
+    </div>
+  </div>
+
+</body>
+</html>

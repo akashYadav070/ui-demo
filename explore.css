@@ -1,0 +1,360 @@
+/* ==========================
+   Global Theme & Resets
+========================== */
+:root {
+  --bg1: #ffffff;
+  --bg2: #e9d3c6;
+  --bg-page: #f4f2ee; /* Slightly darker background so white cards pop */
+  --text: #1f1b14;
+  --text-dark: #111111;
+  --muted: #716b62;
+  --yellow: #EA590D;      /* Primary Accent (Orange) */
+  --yellow-dark: #cc4d0b;
+  --border: #e8dfc4;
+  --border-light: #f0eadd;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: 'Inter', sans-serif;
+  color: var(--text);
+  background: var(--bg-page);
+  line-height: 1.5;
+}
+
+/* ==========================
+   Layout
+========================== */
+.explore-container {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 30px 20px;
+}
+
+.explore-header {
+  margin-bottom: 25px;
+}
+
+.explore-header h1 {
+  font-size: 1.4rem;
+  color: var(--text-dark);
+  font-weight: 600;
+}
+
+.explore-layout {
+  display: flex;
+  gap: 25px;
+  align-items: flex-start;
+}
+
+/* ==========================
+   Filters Sidebar (Left)
+========================== */
+.filters-sidebar {
+  flex: 0 0 280px;
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  padding: 20px;
+  position: sticky;
+  top: 20px; /* Sticks when scrolling */
+}
+
+.filter-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 20px;
+  padding-bottom: 15px;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.filter-title {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  font-weight: 700;
+  color: var(--text-dark);
+  font-size: 1.1rem;
+}
+
+.clear-btn {
+  background: none;
+  border: none;
+  color: var(--yellow);
+  font-weight: 600;
+  font-size: 0.85rem;
+  cursor: pointer;
+}
+
+.clear-btn:hover {
+  color: var(--yellow-dark);
+  text-decoration: underline;
+}
+
+.filter-group {
+  padding: 15px 0;
+  border-bottom: 1px solid var(--border-light);
+}
+
+.filter-group.border-none {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.filter-toggle {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  background: none;
+  border: none;
+  font-size: 0.95rem;
+  font-weight: 600;
+  color: var(--text-dark);
+  cursor: pointer;
+  margin-bottom: 15px;
+}
+
+.arrow {
+  color: var(--muted);
+  transform: rotate(180deg); /* Arrow pointing up like in screenshot */
+  font-family: monospace;
+  font-size: 1.2rem;
+}
+
+.filter-options {
+  display: flex;
+  flex-direction: column;
+  gap: 12px;
+}
+
+.filter-subtitle {
+  font-size: 0.85rem;
+  color: var(--muted);
+  margin-bottom: 5px;
+}
+
+/* Custom Radio Buttons */
+.custom-radio, .custom-checkbox {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+  font-size: 0.9rem;
+  color: var(--text);
+  cursor: pointer;
+}
+
+.custom-radio input, .custom-checkbox input {
+  display: none;
+}
+
+.radio-mark {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #c8c0b3;
+  border-radius: 50%;
+  display: inline-block;
+  position: relative;
+}
+
+.custom-radio input:checked + .radio-mark {
+  border-color: var(--yellow);
+}
+
+.custom-radio input:checked + .radio-mark::after {
+  content: "";
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+  width: 8px;
+  height: 8px;
+  background: var(--yellow);
+  border-radius: 50%;
+}
+
+/* Custom Checkbox */
+.check-mark {
+  width: 16px;
+  height: 16px;
+  border: 1px solid #c8c0b3;
+  border-radius: 4px;
+  display: inline-block;
+  position: relative;
+}
+
+.custom-checkbox input:checked + .check-mark {
+  background: var(--yellow);
+  border-color: var(--yellow);
+}
+
+.custom-checkbox input:checked + .check-mark::after {
+  content: "✓";
+  color: white;
+  font-size: 10px;
+  position: absolute;
+  top: 50%;
+  left: 50%;
+  transform: translate(-50%, -50%);
+}
+
+/* Salary Slider */
+.range-slider {
+  margin-top: 10px;
+}
+
+.range-badge {
+  background: var(--yellow);
+  color: white;
+  padding: 2px 8px;
+  border-radius: 12px;
+  font-size: 0.75rem;
+  font-weight: 600;
+  display: inline-block;
+  margin-bottom: 10px;
+}
+
+.slider {
+  width: 100%;
+  accent-color: var(--yellow);
+  cursor: pointer;
+}
+
+.range-labels {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.8rem;
+  color: var(--muted);
+  margin-top: 5px;
+}
+
+/* ==========================
+   Job Cards List (Right)
+========================== */
+.job-list {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 15px;
+}
+
+.job-card {
+  background: var(--white);
+  border: 1px solid var(--border-light);
+  border-radius: 12px;
+  padding: 20px 24px;
+  box-shadow: 0 4px 15px rgba(0,0,0,0.02);
+  transition: all 0.2s ease;
+  cursor: pointer;
+}
+
+.job-card:hover {
+  border-color: var(--yellow);
+  box-shadow: 0 6px 20px rgba(234, 89, 13, 0.08);
+  transform: translateY(-2px);
+}
+
+.job-card-top {
+  display: flex;
+  align-items: flex-start;
+  gap: 15px;
+  margin-bottom: 15px;
+}
+
+.job-company-logo {
+  width: 45px;
+  height: 45px;
+  background: #fdf5ef;
+  border: 1px solid #f9dfcd;
+  border-radius: 8px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+}
+
+.placeholder-logo {
+  color: var(--yellow-dark);
+  font-weight: 700;
+  font-size: 1.1rem;
+}
+
+.job-info {
+  flex: 1;
+}
+
+.job-info h2 {
+  font-size: 1.15rem;
+  color: var(--text-dark);
+  font-weight: 600;
+  margin-bottom: 4px;
+}
+
+.company-name {
+  font-size: 0.9rem;
+  color: var(--muted);
+}
+
+.job-arrow {
+  color: var(--yellow);
+  font-size: 1.5rem;
+  font-weight: 500;
+}
+
+.job-details {
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+  margin-bottom: 20px;
+}
+
+.detail-item {
+  font-size: 0.9rem;
+  color: var(--muted);
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+
+.detail-item span {
+  font-size: 1rem;
+}
+
+.job-badges {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 10px;
+}
+
+.badge {
+  background: #f6f4f0;
+  color: var(--muted);
+  padding: 6px 12px;
+  border-radius: 6px;
+  font-size: 0.8rem;
+  font-weight: 500;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+}
+
+/* ==========================
+   Responsive Logic
+========================== */
+@media(max-width: 900px) {
+  .explore-layout {
+    flex-direction: column;
+  }
+  
+  .filters-sidebar {
+    width: 100%;
+    position: static;
+  }
+}
