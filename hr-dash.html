@@ -1,58 +1,69 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>HR Dashboard</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="dashboard.css">
-</head>
-<body>
-
-  <div class="app-container">
-    <div class="top-bar">
-      <div class="brand-title">⚙️ HR Panel</div>
-      <div class="user-icons">👤 🔔</div>
-    </div>
-
-    <div class="search-container">
-      <input type="text" class="search-input" placeholder="🔍 Search by Employee Name, ID, or Email">
-    </div>
-
-    <div class="stats-container" style="margin-top: 15px;">
-      <div class="stat-box">
-        <h3>142</h3>
-        <p>Active Employees</p>
-      </div>
-      <div class="stat-box">
-        <h3 style="color: var(--red);">12</h3>
-        <p>Pending Approvals</p>
-      </div>
-    </div>
-
-    <div class="menu-grid">
-      <div class="grid-item"><div class="grid-icon">➕</div><div class="grid-text">Create Employee</div></div>
-      <div class="grid-item"><div class="grid-icon">👥</div><div class="grid-text">Employee List</div></div>
-      <div class="grid-item"><div class="grid-icon">📝</div><div class="grid-text">Leave Approvals</div></div>
-      <div class="grid-item"><div class="grid-icon">📈</div><div class="grid-text">Attendance Reports</div></div>
-      <div class="grid-item"><div class="grid-icon">📁</div><div class="grid-text">HR Documents</div></div>
-      <div class="grid-item"><div class="grid-icon">🎉</div><div class="grid-text">Events</div></div>
-    </div>
-
-    <h3 class="section-title">Pending Leave Requests</h3>
-    <div class="list-container">
-      <div class="list-card">
-        <div class="list-info">
-          <h4>Rahul Sharma (Emp-102)</h4>
-          <p>Sick Leave • 2 Days (28 May - 29 May)</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>HR Panel</title>
+    <link rel="stylesheet" href="hr.css" />
+  </head>
+  <body>
+    <div class="hr-panel">
+      <header class="header">
+        <h2>⚙️ HR Panel</h2>
+        <div>
+          <button>🔔</button>
         </div>
-        <div class="list-actions">
-          <button class="btn-sm btn-accept">Accept</button>
-          <button class="btn-sm btn-reject">Reject</button>
-        </div>
-      </div>
-    </div>
-  </div>
+      </header>
 
-</body>
+      <section class="search-section">
+        <input
+          type="text"
+          placeholder="🔍 Search by Employee Name, ID, or Email"
+        />
+      </section>
+
+      <section class="stats">
+        <div class="stat-card">
+          <h1>142</h1>
+          <p>Active Employees</p>
+        </div>
+        <div class="stat-card">
+          <h1>12</h1>
+          <p>Pending Approvals</p>
+        </div>
+      </section>
+
+      <section class="menu-grid">
+        <div class="menu-card">
+          <span>➕</span
+          ><a href="creat-employe.html"><h3>Create Employee</h3></a>
+        </div>
+        <div class="menu-card">
+          <span>👥</span><a href="profile-form.html"><h3>profile</h3></a>
+        </div>
+        <div class="menu-card">
+          <span>📁</span><a href="employe-detail.html"><h3>Employe detail</h3></a>
+          
+        </div>
+        <div class="menu-card">
+          <span>📝</span><a href="employe-leave.html">
+          <h3>leave-Request</h3></a>
+        </div>
+        <div class="menu-card">
+          <span>📁</span><a href="attandense-detail.html">
+          <h3>Attandence details</h3></a>
+        </div>
+        <div class="menu-card">
+          <span>➕</span><a href="job-post.html">
+          <h3>Job Post</h3></a>
+        </div>
+         <div class="menu-card">
+          <span>📝</span><a href="aplyer-details.html">
+          <h3>Aplyer details</h3></a>
+        </div>
+      </section>
+        </div>
+      </section>
+    </div>
+  </body>
 </html>

@@ -1,0 +1,145 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  min-height: 100vh;
+  padding: 40px;
+  background: linear-gradient(180deg, #fff8f2 0%, #fff2e8 45%, #ffe4d2 100%);
+}
+
+.page {
+  max-width: 1100px;
+  margin: auto;
+}
+
+.header {
+  margin-bottom: 30px;
+}
+
+.header h1 {
+  font-size: 38px;
+  color: #111827;
+  margin-bottom: 8px;
+}
+
+.header p {
+  color: #666;
+}
+
+.applicant-card {
+  background: #fff;
+  border-radius: 22px;
+  padding: 35px;
+  box-shadow: 0 8px 22px rgba(0,0,0,0.08);
+}
+
+.profile-box {
+  display: flex;
+  align-items: center;
+  gap: 18px;
+  padding-bottom: 25px;
+  border-bottom: 1px solid #f1f1f1;
+  margin-bottom: 28px;
+}
+
+.avatar {
+  width: 70px;
+  height: 70px;
+  background: #EA590D;
+  color: white;
+  border-radius: 50%;
+  display: grid;
+  place-items: center;
+  font-size: 30px;
+  font-weight: bold;
+}
+
+.profile-box h2 {
+  font-size: 28px;
+  color: #111827;
+}
+
+.profile-box p {
+  color: #666;
+  margin-top: 6px;
+}
+
+.details-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 22px;
+}
+
+.detail-box {
+  background: #fffaf7;
+  border: 1px solid #ffe0d2;
+  border-radius: 16px;
+  padding: 20px;
+}
+
+.detail-box label {
+  display: block;
+  color: #EA590D;
+  font-weight: bold;
+  margin-bottom: 8px;
+  font-size: 14px;
+}
+
+.detail-box p,
+.detail-box a {
+  font-size: 16px;
+  color: #222;
+  text-decoration: none;
+}
+
+.detail-box a {
+  color: #EA590D;
+  font-weight: bold;
+}
+
+.action-buttons {
+  display: flex;
+  gap: 15px;
+  margin-top: 30px;
+}
+
+button {
+  width: 100%;
+  padding: 16px;
+  border: none;
+  border-radius: 14px;
+  font-size: 17px;
+  font-weight: bold;
+  color: white;
+  cursor: pointer;
+}
+
+.approve-btn {
+  background: #16a34a;
+}
+
+.decline-btn {
+  background: #dc2626;
+}
+
+@media(max-width: 768px) {
+  body {
+    padding: 20px;
+  }
+
+  .details-grid {
+    grid-template-columns: 1fr;
+  }
+
+  .action-buttons {
+    flex-direction: column;
+  }
+
+  .header h1 {
+    font-size: 30px;
+  }
+}

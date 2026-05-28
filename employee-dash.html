@@ -1,45 +1,58 @@
-<!DOCTYPE html>
+<!doctype html>
 <html lang="en">
-<head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Employee Dashboard</title>
-  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="dashboard.css">
-</head>
-<body>
-
-  <div class="app-container">
-    <div class="top-bar">
-      <div class="brand-title">✨ Shine HRM</div>
-      <div class="user-icons">👤 ⚙️</div>
-    </div>
-
-    <div class="action-banner bg-blue">
-      <span>⏱️ Check In</span>
-      <span style="font-size: 0.85rem; font-weight: normal;">Click here to Check In</span>
-    </div>
-
-    <div class="stats-container">
-      <div class="stat-box">
-        <h3>5.25</h3>
-        <p>Available Leaves</p>
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Employee Dashboard</title>
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="em.css" />
+  </head>
+  <body>
+    <div class="app-container">
+      <div class="top-bar">
+        <div class="brand-title">✨ Shine HRM</div><a href="em-profile.html">
+       <div class="user-icons">👤 ⚙️</div> </a>
       </div>
-      <div class="stat-box">
-        <h3>18</h3>
-        <p>Present Days</p>
+
+      
+
+      <div class="stats-container">
+        <div class="stat-box">
+          <h3>5.25</h3>
+          <p>Available Leaves</p>
+        </div>
+        <div class="stat-box">
+          <h3>18</h3>
+          <p>Present Days</p>
+        </div>
+      </div>
+
+      <div class="menu-grid">
+        <div class="grid-item"><a href="em-profile.html">
+          <div class="grid-icon">👤</div>
+          <div class="grid-text">Profile</div>
+        </div></a>
+        <div class="grid-item"><a href="leave-apply.html">
+          <div class="grid-icon">🏖️</div>
+          <div class="grid-text">Leave Apply</div>
+        </div></a>
+        <div class="grid-item"><a href="em-attendance.html">
+          <div class="grid-icon">📅</div>
+          <div class="grid-text">Attendance</div>
+        </div></a>
+        <div class="grid-item"><a href="em-about-company.html">
+          <div class="grid-icon">📊</div>
+          <div class="grid-text">About Company</div>
+        </div></a>
+        <div class="grid-item"><a href="em-assets.html">
+          <div class="grid-icon">📄</div>
+          <div class="grid-text">Assects</div>
+        </div></a>
+        
       </div>
     </div>
-
-    <div class="menu-grid">
-      <div class="grid-item"><div class="grid-icon">👤</div><div class="grid-text">My Profile</div></div>
-      <div class="grid-item"><div class="grid-icon">🏖️</div><div class="grid-text">Apply Leave</div></div>
-      <div class="grid-item"><div class="grid-icon">📅</div><div class="grid-text">Attendance</div></div>
-      <div class="grid-item"><div class="grid-icon">📊</div><div class="grid-text">Leave Balance</div></div>
-      <div class="grid-item"><div class="grid-icon">📄</div><div class="grid-text">HR Policies</div></div>
-      <div class="grid-item"><div class="grid-icon">🎧</div><div class="grid-text">Helpdesk</div></div>
-    </div>
-  </div>
-
-</body>
+  </body>
 </html>

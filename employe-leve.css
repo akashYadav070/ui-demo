@@ -1,0 +1,214 @@
+*{
+  margin:0;
+  padding:0;
+  box-sizing:border-box;
+  font-family:Arial, sans-serif;
+}
+
+body{
+
+  min-height:100vh;
+
+  padding:40px;
+
+  background:linear-gradient(
+    180deg,
+    #fff8f2 0%,
+    #fff2e8 45%,
+    #ffe4d2 100%
+  );
+}
+
+.page{
+  max-width:1450px;
+  margin:auto;
+}
+
+
+/* HEADER */
+
+.header{
+  margin-bottom:30px;
+}
+
+.header h1{
+
+  font-size:38px;
+
+  color:#111827;
+
+  margin-bottom:8px;
+}
+
+.header p{
+  color:#666;
+}
+
+
+/* CARD */
+
+.table-card{
+
+  background:#fff;
+
+  padding:30px;
+
+  border-radius:22px;
+
+  box-shadow:0 8px 22px rgba(0,0,0,0.08);
+
+  overflow-x:auto;
+}
+
+
+/* TABLE */
+
+.table-head,
+.table-row{
+
+  display:grid;
+
+  grid-template-columns:
+  1.1fr
+  0.9fr
+  0.9fr
+  1.2fr
+  1fr
+  1.2fr
+  0.9fr
+  1.4fr;
+
+  gap:14px;
+
+  align-items:center;
+
+  padding:18px 20px;
+
+  min-width:1250px;
+}
+
+.table-head{
+
+  background:#fff4ee;
+
+  color:#EA590D;
+
+  font-weight:bold;
+
+  border-radius:14px;
+
+  margin-bottom:12px;
+}
+
+.table-row{
+
+  border-bottom:1px solid #f1f1f1;
+
+  font-size:15px;
+}
+
+.table-row:hover{
+  background:#fffaf7;
+}
+
+
+/* STATUS */
+
+.status{
+
+  padding:8px 14px;
+
+  border-radius:10px;
+
+  font-weight:bold;
+
+  width:fit-content;
+}
+
+.pending{
+
+  background:#fef3c7;
+
+  color:#b45309;
+}
+
+.approved{
+
+  background:#dcfce7;
+
+  color:#16a34a;
+}
+
+.declined{
+
+  background:#fee2e2;
+
+  color:#dc2626;
+}
+
+
+/* BUTTONS */
+
+.buttons{
+
+  display:flex;
+
+  gap:10px;
+}
+
+.approve-btn{
+
+  padding:10px 16px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#16a34a;
+
+  color:white;
+
+  font-weight:bold;
+
+  cursor:pointer;
+}
+
+.approve-btn:hover{
+  background:#15803d;
+}
+
+.decline-btn{
+
+  padding:10px 16px;
+
+  border:none;
+
+  border-radius:10px;
+
+  background:#dc2626;
+
+  color:white;
+
+  font-weight:bold;
+
+  cursor:pointer;
+}
+
+.decline-btn:hover{
+  background:#b91c1c;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+  body{
+    padding:20px;
+  }
+
+  .header h1{
+    font-size:30px;
+  }
+
+}

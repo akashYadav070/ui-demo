@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Apply Leave</title>
+  <link rel="stylesheet" href="leave-apply.css" />
+</head>
+<body>
+
+  <div class="leave-container">
+
+    <div class="leave-header">
+      <h1>Apply Leave</h1>
+      <p>Fill leave details and check your leave status</p>
+    </div>
+
+    <form class="leave-form">
+
+      <div class="form-grid">
+
+        <div class="input-box full">
+          <label>Reason</label>
+          <textarea placeholder="Enter leave reason" required></textarea>
+        </div>
+
+        <div class="input-box">
+          <label>Start Date</label>
+          <input type="date" required />
+        </div>
+
+        <div class="input-box">
+          <label>End Date</label>
+          <input type="date" required />
+        </div>
+
+        <div class="input-box">
+          <label>Leave Type</label>
+          <select required>
+            <option value="">Select leave type</option>
+            <option value="medical">Medical Leave</option>
+            <option value="marriage">Marriage Leave</option>
+            <option value="death">Emergency Leave</option>
+            <option value="casual">Casual Leave</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Leave Status</label>
+          <select disabled>
+            <option>Pending</option>
+            <option>Approved</option>
+            <option>Declined</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Total Leave</label>
+          <input type="number" placeholder="Example: 2" required />
+        </div>
+
+      </div>
+
+      <button type="submit">Submit Leave Request</button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>

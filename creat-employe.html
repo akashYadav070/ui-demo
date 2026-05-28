@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create Employee Form</title>
+
+  <link rel="stylesheet" href="employe.css" />
+</head>
+
+<body>
+
+  <div class="form-container">
+
+    <h1>Create Employee</h1>
+
+    <p class="subtitle">
+      Add employee details from HR panel
+    </p>
+
+    <form>
+
+      <div class="form-grid">
+
+        <!-- EMPLOYEE NAME -->
+
+        <div class="input-box">
+          <label>Employee Name</label>
+          <input type="text" placeholder="Enter employee name" required />
+        </div>
+
+        <!-- EMAIL -->
+
+        <div class="input-box">
+          <label>Email</label>
+          <input type="email" placeholder="Enter employee email" required />
+        </div>
+
+        <!-- EMPLOYEE ID -->
+
+        <div class="input-box">
+          <label>Employee ID</label>
+          <input type="text" placeholder="EMP-101" required />
+        </div>
+
+        <!-- WORK MODE -->
+
+        <div class="input-box">
+          <label>Work Mode</label>
+
+          <select required>
+            <option value="">Select work mode</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="remote">Remote</option>
+            <option value="onsite">On Site</option>
+          </select>
+        </div>
+
+        <!-- GENDER -->
+
+        <div class="input-box">
+          <label>Gender</label>
+
+          <select required>
+            <option value="">Select gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <!-- JOINING DATE -->
+
+        <div class="input-box">
+          <label>Joining Date</label>
+          <input type="date" required />
+        </div>
+
+        <!-- SHIFT -->
+
+        <div class="input-box">
+          <label>Shift</label>
+
+          <select required>
+            <option value="">Select shift</option>
+            <option value="day">Day</option>
+            <option value="night">Night</option>
+          </select>
+        </div>
+
+        <!-- SALARY -->
+
+        <div class="input-box">
+          <label>Salary</label>
+          <input type="number" placeholder="Enter salary" required />
+        </div>
+
+        <!-- BONUS -->
+
+        <div class="input-box">
+          <label>Bonus</label>
+          <input type="number" placeholder="Enter bonus" />
+        </div>
+
+        <!-- EMERGENCY CONTACT -->
+
+        <div class="input-box">
+          <label>Emergency Contact</label>
+          <input type="tel" placeholder="+91 9876543210" required />
+        </div>
+
+        <!-- ASSET -->
+
+        <div class="input-box">
+          <label>Asset Input</label>
+          <input type="text" placeholder="Laptop, ID card, Mobile..." />
+        </div>
+
+        <!-- STATUS -->
+
+        <div class="input-box">
+          <label>Status</label>
+
+          <select required>
+            <option value="">Select status</option>
+            <option value="active">Active</option>
+            <option value="inactive">Inactive</option>
+          </select>
+        </div>
+
+        <!-- DEPARTMENT -->
+
+        <div class="input-box">
+          <label>Department ID</label>
+          <input type="text" placeholder="Enter department id" required />
+        </div>
+
+      </div>
+
+      <!-- REFERRAL -->
+
+      <input type="checkbox" id="referralCheck" hidden />
+
+      <label for="referralCheck" class="checkbox-box">
+
+        <input
+          type="checkbox"
+          onclick="
+          document.getElementById('referralCheck').checked = this.checked
+          "
+        />
+
+        Is employee referred?
+
+      </label>
+
+      <!-- REFERRAL FIELDS -->
+
+      <div class="referral-fields">
+
+        <div class="input-box">
+          <label>Referral Employee ID</label>
+
+          <input
+            type="text"
+            placeholder="Enter referral employee id"
+          />
+        </div>
+
+        <div class="input-box">
+          <label>Referral Name</label>
+
+          <input
+            type="text"
+            placeholder="Enter referral name"
+          />
+        </div>
+
+      </div>
+
+      <!-- BUTTON -->
+
+      <button type="submit">
+        Create Employee
+      </button>
+
+    </form>
+
+  </div>
+
+</body>
+</html>

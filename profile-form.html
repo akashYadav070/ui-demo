@@ -1,0 +1,113 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Profile Form</title>
+  <link rel="stylesheet" href="profile-fom.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Profile Form</h1>
+    <p class="subtitle">Add your profile details</p>
+
+    <form>
+      <div class="form-grid">
+
+        <div class="input-box">
+          <label>Name</label>
+          <input type="text" placeholder="Enter name" required />
+        </div>
+
+        <div class="input-box">
+          <label>Email</label>
+          <input type="email" placeholder="Enter email" required />
+        </div>
+
+        <div class="input-box">
+          <label>Branch Name</label>
+          <select required>
+            <option value="">Select branch</option>
+            <option value="a">A Branch</option>
+            <option value="b">B Branch</option>
+            <option value="c">C Branch</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Company Name</label>
+          <input type="text" placeholder="Enter company name" required />
+        </div>
+
+        <div class="input-box full">
+          <label>Address</label>
+          <textarea placeholder="Enter address" required></textarea>
+        </div>
+
+        <div class="input-box">
+          <label>City</label>
+          <input type="text" placeholder="Enter city" required />
+        </div>
+
+        <div class="input-box">
+          <label>State</label>
+          <select required>
+            <option value="">Select state</option>
+            <option>Andhra Pradesh</option>
+            <option>Arunachal Pradesh</option>
+            <option>Assam</option>
+            <option>Bihar</option>
+            <option>Chhattisgarh</option>
+            <option>Goa</option>
+            <option>Gujarat</option>
+            <option>Haryana</option>
+            <option>Himachal Pradesh</option>
+            <option>Jharkhand</option>
+            <option>Karnataka</option>
+            <option>Kerala</option>
+            <option>Madhya Pradesh</option>
+            <option>Maharashtra</option>
+            <option>Manipur</option>
+            <option>Meghalaya</option>
+            <option>Mizoram</option>
+            <option>Nagaland</option>
+            <option>Odisha</option>
+            <option>Punjab</option>
+            <option>Rajasthan</option>
+            <option>Sikkim</option>
+            <option>Tamil Nadu</option>
+            <option>Telangana</option>
+            <option>Tripura</option>
+            <option>Uttar Pradesh</option>
+            <option>Uttarakhand</option>
+            <option>West Bengal</option>
+            <option>Andaman and Nicobar Islands</option>
+            <option>Chandigarh</option>
+            <option>Dadra and Nagar Haveli and Daman and Diu</option>
+            <option>Delhi</option>
+            <option>Jammu and Kashmir</option>
+            <option>Ladakh</option>
+            <option>Lakshadweep</option>
+            <option>Puducherry</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Phone Number</label>
+          <input type="tel" placeholder="+91 9876543210" required />
+        </div>
+
+        <div class="input-box">
+          <label>Join Date</label>
+          <input type="date" required />
+        </div>
+
+      </div>
+
+      <button type="submit">Save Profile</button>
+    </form>
+  </div>
+
+</body>
+</html>

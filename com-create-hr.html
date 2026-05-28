@@ -1,0 +1,151 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Create HR</title>
+  <link rel="stylesheet" href="com-create-hr.css" />
+</head>
+<body>
+
+  <div class="form-container">
+    <h1>Create HR</h1>
+    <p class="subtitle">Add new HR details</p>
+
+    <form>
+      <div class="form-grid">
+
+        <div class="input-box">
+          <label>Name</label>
+          <input type="text" placeholder="Enter HR name" required />
+        </div>
+
+        <div class="input-box">
+          <label>Email ID</label>
+          <input type="email" placeholder="Enter HR email" required />
+        </div>
+
+        <div class="input-box">
+          <label>Branch ID</label>
+          <input type="text" placeholder="Enter branch id" required />
+        </div>
+
+        <div class="input-box">
+          <label>Phone</label>
+          <input type="tel" placeholder="+91 9876543210" required />
+        </div>
+
+        <div class="input-box">
+          <label>Role</label>
+          <input type="text" placeholder="HR Manager" required />
+        </div>
+
+        <div class="input-box">
+          <label>Gender</label>
+          <select required>
+            <option value="">Select gender</option>
+            <option value="male">Male</option>
+            <option value="female">Female</option>
+            <option value="other">Other</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Joining Date</label>
+          <input type="date" required />
+        </div>
+
+        <div class="input-box">
+          <label>Shift</label>
+          <select required>
+            <option value="">Select shift</option>
+            <option value="day">Day</option>
+            <option value="night">Night</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>Work Mode</label>
+          <select required>
+            <option value="">Select work mode</option>
+            <option value="hybrid">Hybrid</option>
+            <option value="remote">Remote</option>
+            <option value="onsite">On Site</option>
+          </select>
+        </div>
+
+        <div class="input-box">
+          <label>City</label>
+          <input type="text" placeholder="Enter city" required />
+        </div>
+
+        <div class="input-box">
+          <label>State</label>
+          <input type="text" placeholder="Enter state" required />
+        </div>
+
+        <div class="input-box">
+          <label>Country</label>
+          <input type="text" placeholder="Enter country" required />
+        </div>
+
+        <div class="input-box">
+          <label>Company ID</label>
+          <input type="text" placeholder="Enter company id" required />
+        </div>
+
+        <div class="input-box">
+          <label>Salary</label>
+          <input type="number" placeholder="Enter salary" required />
+        </div>
+
+        <div class="input-box">
+          <label>Assessment</label>
+          <input type="text" placeholder="Enter assessment details" />
+        </div>
+
+        <div class="input-box">
+          <label>Emergency Contact</label>
+          <input type="tel" placeholder="+91 9876543210" required />
+        </div>
+
+        <div class="input-box">
+          <label>Bonus</label>
+          <input type="number" placeholder="Enter bonus" />
+        </div>
+
+        <div class="input-box full">
+          <label>Address</label>
+          <textarea placeholder="Enter address" required></textarea>
+        </div>
+
+      </div>
+
+      <input type="checkbox" id="referralCheck" hidden />
+
+      <label for="referralCheck" class="checkbox-box">
+        <input
+          type="checkbox"
+          onclick="document.getElementById('referralCheck').checked = this.checked"
+        />
+        Is HR referred?
+      </label>
+
+      <div class="referral-fields">
+        <div class="input-box">
+          <label>Referral ID</label>
+          <input type="text" placeholder="Enter referral id" />
+        </div>
+
+        <div class="input-box">
+          <label>Referral Name</label>
+          <input type="text" placeholder="Enter referral name" />
+        </div>
+      </div>
+
+      <button type="submit">Create HR</button>
+    </form>
+  </div>
+
+</body>
+</html>
